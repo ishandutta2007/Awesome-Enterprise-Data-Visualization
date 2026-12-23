@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Foundry Charts (Contour, Quiver & Slate)](https://palantir.com)**  
-
-  Enterprise visual analytics suite built atop Palantir's Ontology supporting point-and-click cohort charts, time-series signal visualizations, and custom operational dashboards with row-level security.
-
-
-
-- **[Tableau (Salesforce)](https://tableau.com)**  
-
-  Industry-benchmark visual analytics platform powered by the VizQL engine enabling drag-and-drop visual exploration, interactive storyboards, and enterprise dashboard governance.
-
-
-
-- **[Microsoft Power BI (Microsoft Fabric)](https://microsoft.com)**  
-
-  Ubiquitous enterprise reporting and visualization suite featuring custom visuals marketplace, DAX semantic modeling, paginated reports, and deep Microsoft 365 integration.
-
-
-
-- **[Google Looker & Looker Studio](https://google.com)**  
-
-  Enterprise BI and embedded visualization platform backed by LookML semantic models for consistent KPI charts, drill-downs, and white-label customer portals.
-
-
-
-- **[Sigma Computing](https://sigmacomputing.com)**  
-
-  Cloud-native visual analytics and spreadsheet platform compiling live formulas and interactive charts directly into SQL queries against Snowflake, Databricks, and BigQuery.
-
-
-
-- **[Observable (Observable Framework & Cloud)](https://observablehq.com)**  
-
-  Collaborative data visualization and static data-app platform created by the authors of D3.js and Observable Plot for interactive JavaScript visual storytelling.
-
-
-
-- **[Highcharts](https://highcharts.com)**  
-
-  Enterprise-grade interactive JavaScript charting suite (Highcharts, Highcharts Stock, Maps, Gantt) renowned for accessibility compliance, export servers, and financial time-series charts.
-
-
-
-- **[Plotly Dash Enterprise](https://plotly.com)**  
-
-  Commercial enterprise platform for scaling open-source Python Dash analytical web applications with Kubernetes deployment, snapshot engine, and SSO/RBAC security.
-
-
-
-- **[Mode (by ThoughtSpot)](https://mode.com)**  
-
-  Collaborative BI platform uniting a cloud SQL editor, integrated Python/R notebooks, and interactive visual charts for modern data science and analytics teams.
-
-
-
-- **[Metabase Cloud](https://metabase.com)**  
-
-  Managed cloud deployment of the popular open-source BI tool offering zero-ops hosting, embedded analytics SDKs, interactive drill-throughs, and scheduled Slack/email dashboards.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Power BI (Microsoft Fabric)](https://microsoft.com)** | Ubiquitous enterprise reporting and visualization suite featuring custom visuals marketplace, DAX semantic modeling, paginated reports, and deep Microsoft 365 integration. | $14/user/month (Power BI Pro, billed annually) | Free tier (Fabric Free): Local authoring in Power BI Desktop & personal workspace; cannot share/publish to collaborative workspaces | ~$3.1T+ market cap / ~$245B+ annual revenue (Microsoft) |
+| **[Google Looker & Looker Studio](https://google.com)** | Enterprise BI and embedded visualization platform backed by LookML semantic models for consistent KPI charts, drill-downs, and white-label customer portals. | $9/user/project/month (Looker Studio Pro; Looker core is enterprise-quoted) | Free forever (Looker Studio): Unlimited reports & Google connectors; 1 scheduled delivery/day/report; individual asset ownership only | ~$2.1T+ market cap / ~$350B+ annual revenue (Google / Alphabet) |
+| **[Palantir Foundry Charts (Contour, Quiver & Slate)](https://palantir.com)** | Enterprise visual analytics suite built atop Palantir's Ontology supporting point-and-click cohort charts, time-series signal visualizations, and custom operational dashboards with row-level security. | Enterprise contracts (pilot/discovery packages via public frameworks like UK G-Cloud) | No public free tier; time-bound sales-led pilots/PoCs (typically 1–3 months) with scoped data connectors & user seats | ~$423B market cap / ~$4.5B FY25 revenue (Palantir) |
+| **[Tableau (Salesforce)](https://tableau.com)** | Industry-benchmark visual analytics platform powered by the VizQL engine enabling drag-and-drop visual exploration, interactive storyboards, and enterprise dashboard governance. | $15/user/month (Viewer), $42/user/month (Explorer), $75/user/month (Creator) | 14-day free trial (full Creator access, no credit card); Tableau Public is free forever but all workbooks/data are public | ~$300B+ market cap / ~$38B+ annual revenue (Salesforce) |
+| **[Sigma Computing](https://sigmacomputing.com)** | Cloud-native visual analytics and spreadsheet platform compiling live formulas and interactive charts directly into SQL queries against Snowflake, Databricks, and BigQuery. | ~$300/month baseline est. (sales-led role licenses + usage credits) | 7-day free trial with core features, sample data connection, or bring-your-own cloud data warehouse | ~$3B valuation / ~$200M ARR |
+| **[Mode (by ThoughtSpot)](https://mode.com)** | Collaborative BI platform uniting a cloud SQL editor, integrated Python/R notebooks, and interactive visual charts for modern data science and analytics teams. | $25/user/month (ThoughtSpot Essentials, billed annually) | 14-day free trial (Essentials/Pro, no credit card); Essentials capped at 25M rows & 5–50 users | ~$1.1B–$4.2B valuation / ~$190M–$200M+ ARR (ThoughtSpot) |
+| **[Plotly Dash Enterprise](https://plotly.com)** | Commercial enterprise platform for scaling open-source Python Dash analytical web applications with Kubernetes deployment, snapshot engine, and SSO/RBAC security. | $7/month (Plotly Cloud Pro); Dash Enterprise via enterprise quote | 30-day free trial for Dash Enterprise (full multi-developer evaluation); Plotly Cloud Free tier ($0/mo) with trial AI credits | ~$134M–$188M est. valuation / ~$18M–$27M est. ARR |
+| **[Observable (Observable Framework & Cloud)](https://observablehq.com)** | Collaborative data visualization and static data-app platform created by the authors of D3.js and Observable Plot for interactive JavaScript visual storytelling. | $22/month (Pro, billed annually) or $40/editor/month (Team) | Free forever personal tier: Unlimited notebooks, 1 GB/mo file attachments, 50 min/mo compute, watermarked embeds | ~$142M valuation (Series B) / ~$7.1M est. ARR |
+| **[Metabase Cloud](https://metabase.com)** | Managed cloud deployment of the popular open-source BI tool offering zero-ops hosting, embedded analytics SDKs, interactive drill-throughs, and scheduled Slack/email dashboards. | $100/month (Starter Cloud, includes 5 users; +$6/user/mo) | 14-day free trial (Starter & Pro Cloud); self-hosted Open Source edition is free forever with unlimited users | ~$51M–$53M VC funding / ~$13M–$15.8M est. ARR |
+| **[Highcharts](https://highcharts.com)** | Enterprise-grade interactive JavaScript charting suite (Highcharts, Highcharts Stock, Maps, Gantt) renowned for accessibility compliance, export servers, and financial time-series charts. | ~$400–$550/developer seat (Internal license, perpetual w/ 1 yr support) | Free forever for non-commercial use (personal, school, non-profit, open-source); commercial/internal business use requires paid license | ~$6.5M–$10M est. annual revenue (Highsoft AS) |
 
 
 
