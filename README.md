@@ -54,90 +54,90 @@ The standalone **Enterprise Data Visualization** market is estimated at **~$11.6
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending). Click any star badge to view the repository's stargazers.
+Sorted by GitHub Stars_Count (descending). Click any Stars_Badge to view the repository's stargazers.
 
-- **[D3.js (`d3/d3`)](https://github.com/d3/d3)** [![GitHub Stars](https://img.shields.io/github/stars/d3/d3?style=social&color=white)](https://github.com/d3/d3/stargazers)  
+- **[D3.js (`d3/d3`)](https://github.com/d3/d3)** [![GitHub_Stars](https://img.shields.io/github/stars/d3/d3?style=social&color=white)](https://github.com/d3/d3/stargazers)  
   Foundational, low-level open-source JavaScript library for binding arbitrary data to the DOM/SVG/Canvas—the gold standard for bespoke, publication-grade interactive visualizations.
 
-- **[Grafana (`grafana/grafana`)](https://github.com/grafana/grafana)** [![GitHub Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+- **[Grafana (`grafana/grafana`)](https://github.com/grafana/grafana)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
   Ubiquitous open-source real-time visualization and operational dashboarding platform supporting 150+ time-series, SQL, and streaming data sources with dynamic alerting.
 
-- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Flagship enterprise-ready open-source Business Intelligence and data visualization platform featuring 40+ interactive chart types, SQL Lab, a lightweight semantic layer, and granular RBAC.
 
-- **[Apache ECharts (`apache/echarts`)](https://github.com/apache/echarts)** [![GitHub Stars](https://img.shields.io/github/stars/apache/echarts?style=social&color=white)](https://github.com/apache/echarts/stargazers)  
+- **[Apache ECharts (`apache/echarts`)](https://github.com/apache/echarts)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/echarts?style=social&color=white)](https://github.com/apache/echarts/stargazers)  
   Powerful, feature-rich open-source JavaScript visualization library offering Canvas and SVG rendering, rich 2D/3D charts, geographic maps, visualMap brushes, and mobile responsiveness.
 
-- **[Chart.js (`chartjs/Chart.js`)](https://github.com/chartjs/Chart.js)** [![GitHub Stars](https://img.shields.io/github/stars/chartjs/Chart.js?style=social&color=white)](https://github.com/chartjs/Chart.js/stargazers)  
+- **[Chart.js (`chartjs/Chart.js`)](https://github.com/chartjs/Chart.js)** [![GitHub_Stars](https://img.shields.io/github/stars/chartjs/Chart.js?style=social&color=white)](https://github.com/chartjs/Chart.js/stargazers)  
   Simple, clean, lightweight open-source HTML5 Canvas charting library ideal for responsive web dashboards, line/bar/radar charts, and fast bundle sizes.
 
-- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   User-friendly open-source BI and self-service visualization suite enabling business users to explore tables visually, build interactive dashboards, and embed charts without SQL.
 
-- **[Streamlit (`streamlit/streamlit`)](https://github.com/streamlit/streamlit)** [![GitHub Stars](https://img.shields.io/github/stars/streamlit/streamlit?style=social&color=white)](https://github.com/streamlit/streamlit/stargazers)  
+- **[Streamlit (`streamlit/streamlit`)](https://github.com/streamlit/streamlit)** [![GitHub_Stars](https://img.shields.io/github/stars/streamlit/streamlit?style=social&color=white)](https://github.com/streamlit/streamlit/stargazers)  
   Popular open-source Python framework turning data scripts, Altair/Plotly charts, and Pandas/DuckDB queries into interactive shareable web applications in minutes.
 
-- **[Redash (`getredash/redash`)](https://github.com/getredash/redash)** [![GitHub Stars](https://img.shields.io/github/stars/getredash/redash?style=social&color=white)](https://github.com/getredash/redash/stargazers)  
+- **[Redash (`getredash/redash`)](https://github.com/getredash/redash)** [![GitHub_Stars](https://img.shields.io/github/stars/getredash/redash?style=social&color=white)](https://github.com/getredash/redash/stargazers)  
   Open-source SQL query and dashboarding tool enabling teams to query data sources, build visualizations, and share scheduled dashboards.
 
-- **[Recharts (`recharts/recharts`)](https://github.com/recharts/recharts)** [![GitHub Stars](https://img.shields.io/github/stars/recharts/recharts?style=social&color=white)](https://github.com/recharts/recharts/stargazers)  
+- **[Recharts (`recharts/recharts`)](https://github.com/recharts/recharts)** [![GitHub_Stars](https://img.shields.io/github/stars/recharts/recharts?style=social&color=white)](https://github.com/recharts/recharts/stargazers)  
   Composable, declarative React charting library built on D3 primitives for responsive SVG charts in React applications.
 
-- **[Dash (`plotly/dash`)](https://github.com/plotly/dash)** [![GitHub Stars](https://img.shields.io/github/stars/plotly/dash?style=social&color=white)](https://github.com/plotly/dash/stargazers)  
+- **[Dash (`plotly/dash`)](https://github.com/plotly/dash)** [![GitHub_Stars](https://img.shields.io/github/stars/plotly/dash?style=social&color=white)](https://github.com/plotly/dash/stargazers)  
   Reactive Python web framework for building analytical data apps and interactive dashboards without writing JavaScript.
 
-- **[Marimo (`marimo-team/marimo`)](https://github.com/marimo-team/marimo)** [![GitHub Stars](https://img.shields.io/github/stars/marimo-team/marimo?style=social&color=white)](https://github.com/marimo-team/marimo/stargazers)  
+- **[Marimo (`marimo-team/marimo`)](https://github.com/marimo-team/marimo)** [![GitHub_Stars](https://img.shields.io/github/stars/marimo-team/marimo?style=social&color=white)](https://github.com/marimo-team/marimo/stargazers)  
   Modern, reactive open-source Python notebook storing code as clean `.py` files with interactive UI sliders, reactive charts, and one-command web app deployment.
 
-- **[Visx (`airbnb/visx`)](https://github.com/airbnb/visx)** [![GitHub Stars](https://img.shields.io/github/stars/airbnb/visx?style=social&color=white)](https://github.com/airbnb/visx/stargazers)  
+- **[Visx (`airbnb/visx`)](https://github.com/airbnb/visx)** [![GitHub_Stars](https://img.shields.io/github/stars/airbnb/visx?style=social&color=white)](https://github.com/airbnb/visx/stargazers)  
   Modular collection of expressive, low-level React visualization primitives from Airbnb combining D3 math with React DOM rendering.
 
-- **[Bokeh (`bokeh/bokeh`)](https://github.com/bokeh/bokeh)** [![GitHub Stars](https://img.shields.io/github/stars/bokeh/bokeh?style=social&color=white)](https://github.com/bokeh/bokeh/stargazers)  
+- **[Bokeh (`bokeh/bokeh`)](https://github.com/bokeh/bokeh)** [![GitHub_Stars](https://img.shields.io/github/stars/bokeh/bokeh?style=social&color=white)](https://github.com/bokeh/bokeh/stargazers)  
   Interactive Python visualization library targeting modern web browsers for streaming, linked-brushing, and large-dataset dashboards.
 
-- **[Plotly.js (`plotly/plotly.js`)](https://github.com/plotly/plotly.js)** [![GitHub Stars](https://img.shields.io/github/stars/plotly/plotly.js?style=social&color=white)](https://github.com/plotly/plotly.js/stargazers)  
+- **[Plotly.js (`plotly/plotly.js`)](https://github.com/plotly/plotly.js)** [![GitHub_Stars](https://img.shields.io/github/stars/plotly/plotly.js?style=social&color=white)](https://github.com/plotly/plotly.js/stargazers)  
   High-level, declarative open-source JavaScript graphing library supporting 40+ chart types including 3D, statistical, and WebGL-accelerated plots.
 
-- **[deck.gl (`visgl/deck.gl`)](https://github.com/visgl/deck.gl)** [![GitHub Stars](https://img.shields.io/github/stars/visgl/deck.gl?style=social&color=white)](https://github.com/visgl/deck.gl/stargazers)  
+- **[deck.gl (`visgl/deck.gl`)](https://github.com/visgl/deck.gl)** [![GitHub_Stars](https://img.shields.io/github/stars/visgl/deck.gl?style=social&color=white)](https://github.com/visgl/deck.gl/stargazers)  
   GPU-powered, WebGL2/WebGPU open-source visual exploratory framework engineered for rendering millions of geospatial points, arcs, 3D buildings, and heatmaps at 60fps.
 
-- **[Nivo (`plouc/nivo`)](https://github.com/plouc/nivo)** [![GitHub Stars](https://img.shields.io/github/stars/plouc/nivo?style=social&color=white)](https://github.com/plouc/nivo/stargazers)  
+- **[Nivo (`plouc/nivo`)](https://github.com/plouc/nivo)** [![GitHub_Stars](https://img.shields.io/github/stars/plouc/nivo?style=social&color=white)](https://github.com/plouc/nivo/stargazers)  
   Rich set of dataviz components for React built on D3, offering SVG, HTML, and Canvas rendering modes with server-side rendering support.
 
-- **[Kepler.gl (`keplergl/kepler.gl`)](https://github.com/keplergl/kepler.gl)** [![GitHub Stars](https://img.shields.io/github/stars/keplergl/kepler.gl?style=social&color=white)](https://github.com/keplergl/kepler.gl/stargazers)  
+- **[Kepler.gl (`keplergl/kepler.gl`)](https://github.com/keplergl/kepler.gl)** [![GitHub_Stars](https://img.shields.io/github/stars/keplergl/kepler.gl?style=social&color=white)](https://github.com/keplergl/kepler.gl/stargazers)  
   Powerful open-source web application built on `deck.gl` for visual exploration of large-scale geospatial datasets, trip trajectories, and hexbin aggregations in the browser.
 
-- **[Perspective (`finos/perspective`)](https://github.com/finos/perspective)** [![GitHub Stars](https://img.shields.io/github/stars/finos/perspective?style=social&color=white)](https://github.com/finos/perspective/stargazers)  
+- **[Perspective (`finos/perspective`)](https://github.com/finos/perspective)** [![GitHub_Stars](https://img.shields.io/github/stars/finos/perspective?style=social&color=white)](https://github.com/finos/perspective/stargazers)  
   High-performance open-source streaming data visualization and WebAssembly pivot-table/chart engine built in C++ and Rust for real-time financial grids and analytics.
 
-- **[uPlot (`leeoniya/uPlot`)](https://github.com/leeoniya/uPlot)** [![GitHub Stars](https://img.shields.io/github/stars/leeoniya/uPlot?style=social&color=white)](https://github.com/leeoniya/uPlot/stargazers)  
+- **[uPlot (`leeoniya/uPlot`)](https://github.com/leeoniya/uPlot)** [![GitHub_Stars](https://img.shields.io/github/stars/leeoniya/uPlot?style=social&color=white)](https://github.com/leeoniya/uPlot/stargazers)  
   Ultra-fast, tiny (~45KB) open-source Canvas 2D time-series and XY plotter capable of rendering 100,000+ streaming data points in under 25 milliseconds with minimal RAM.
 
-- **[Vega-Altair (`vega/altair`)](https://github.com/vega/altair)** [![GitHub Stars](https://img.shields.io/github/stars/vega/altair?style=social&color=white)](https://github.com/vega/altair/stargazers)  
+- **[Vega-Altair (`vega/altair`)](https://github.com/vega/altair)** [![GitHub_Stars](https://img.shields.io/github/stars/vega/altair?style=social&color=white)](https://github.com/vega/altair/stargazers)  
   Declarative statistical visualization library for Python built on Vega-Lite enabling concise, composable Grammar-of-Graphics charts in Jupyter and Marimo.
 
-- **[Evidence (`evidence-dev/evidence`)](https://github.com/evidence-dev/evidence)** [![GitHub Stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
+- **[Evidence (`evidence-dev/evidence`)](https://github.com/evidence-dev/evidence)** [![GitHub_Stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
   Code-first open-source Business Intelligence framework turning Markdown and SQL queries into fast, reactive, publication-quality web reports and dashboards in Git.
 
-- **[Apache Zeppelin (`apache/zeppelin`)](https://github.com/apache/zeppelin)** [![GitHub Stars](https://img.shields.io/github/stars/apache/zeppelin?style=social&color=white)](https://github.com/apache/zeppelin/stargazers)  
+- **[Apache Zeppelin (`apache/zeppelin`)](https://github.com/apache/zeppelin)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/zeppelin?style=social&color=white)](https://github.com/apache/zeppelin/stargazers)  
   Web-based notebook enabling data-driven, interactive data analytics and collaborative documents with SQL, Scala, Python, and Spark.
 
-- **[Lightdash (`lightdash/lightdash`)](https://github.com/lightdash/lightdash)** [![GitHub Stars](https://img.shields.io/github/stars/lightdash/lightdash?style=social&color=white)](https://github.com/lightdash/lightdash/stargazers)  
+- **[Lightdash (`lightdash/lightdash`)](https://github.com/lightdash/lightdash)** [![GitHub_Stars](https://img.shields.io/github/stars/lightdash/lightdash?style=social&color=white)](https://github.com/lightdash/lightdash/stargazers)  
   Modern open-source Looker alternative built natively on `dbt`—automatically generating interactive charts and self-service dashboards from governed `dbt` metrics.
 
-- **[Panel (`holoviz/panel`)](https://github.com/holoviz/panel)** [![GitHub Stars](https://img.shields.io/github/stars/holoviz/panel?style=social&color=white)](https://github.com/holoviz/panel/stargazers)  
+- **[Panel (`holoviz/panel`)](https://github.com/holoviz/panel)** [![GitHub_Stars](https://img.shields.io/github/stars/holoviz/panel?style=social&color=white)](https://github.com/holoviz/panel/stargazers)  
   Open-source Python library from HoloViz for building custom interactive web apps and dashboards from notebooks using Bokeh, Plotly, Matplotlib, or Vega.
 
-- **[Vega-Lite (`vega/vega-lite`)](https://github.com/vega/vega-lite)** [![GitHub Stars](https://img.shields.io/github/stars/vega/vega-lite?style=social&color=white)](https://github.com/vega/vega-lite/stargazers)  
+- **[Vega-Lite (`vega/vega-lite`)](https://github.com/vega/vega-lite)** [![GitHub_Stars](https://img.shields.io/github/stars/vega/vega-lite?style=social&color=white)](https://github.com/vega/vega-lite/stargazers)  
   Declarative open-source visualization grammar expressing interactive charts, multi-view selections, and statistical graphics as portable JSON specifications.
 
-- **[Observable Plot (`observablehq/plot`)](https://github.com/observablehq/plot)** [![GitHub Stars](https://img.shields.io/github/stars/observablehq/plot?style=social&color=white)](https://github.com/observablehq/plot/stargazers)  
+- **[Observable Plot (`observablehq/plot`)](https://github.com/observablehq/plot)** [![GitHub_Stars](https://img.shields.io/github/stars/observablehq/plot?style=social&color=white)](https://github.com/observablehq/plot/stargazers)  
   Concise, expressive open-source JavaScript visualization library built on D3 implementing a layered Grammar of Graphics for rapid exploratory data analysis.
 
-- **[Tremor (`tremorlabs/tremor`)](https://github.com/tremorlabs/tremor)** [![GitHub Stars](https://img.shields.io/github/stars/tremorlabs/tremor?style=social&color=white)](https://github.com/tremorlabs/tremor/stargazers)  
+- **[Tremor (`tremorlabs/tremor`)](https://github.com/tremorlabs/tremor)** [![GitHub_Stars](https://img.shields.io/github/stars/tremorlabs/tremor?style=social&color=white)](https://github.com/tremorlabs/tremor/stargazers)  
   Open-source React components and Tailwind CSS primitives purpose-built for crafting clean, modern SaaS analytics dashboards.
 
-- **[Graphic Walker (`Kanaries/graphic-walker`)](https://github.com/Kanaries/graphic-walker)** [![GitHub Stars](https://img.shields.io/github/stars/Kanaries/graphic-walker?style=social&color=white)](https://github.com/Kanaries/graphic-walker/stargazers)  
+- **[Graphic Walker (`Kanaries/graphic-walker`)](https://github.com/Kanaries/graphic-walker)** [![GitHub_Stars](https://img.shields.io/github/stars/Kanaries/graphic-walker?style=social&color=white)](https://github.com/Kanaries/graphic-walker/stargazers)  
   Embeddable open-source visual analytics component offering a Tableau-like drag-and-drop shelf interface for exploratory data visualization inside web apps and notebooks.
 
 ---
@@ -167,3 +167,12 @@ Thank you for exploring **Awesome Enterprise Data Visualization**! If you found 
 ## ⚖️ Disclaimer
 
 Pricing, free-tier limits, and company valuations/revenues are based on publicly available information as of December 2026 and are subject to change. Always verify current terms directly with the respective vendor.
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Enterprise-Data-Visualization&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Enterprise-Data-Visualization_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Enterprise-Data-Visualization_growth.svg">
+  </picture>
+</a>
